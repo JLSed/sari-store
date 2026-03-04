@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://ck8j1xayfluw2"]
+
+[ext_resource type="Script" uid="uid://vfb0esqt4x7o" path="res://slot.gd" id="1_ym7s8"]
+[ext_resource type="Texture2D" uid="uid://dmgtleowpfuws" path="res://icon.svg" id="2_amjws"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ym7s8"]
+
+[node name="Slot" type="Area2D" groups=["drop_slot"]]
+script = ExtResource("1_ym7s8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ym7s8")
+
+[node name="Icon" type="Sprite2D" parent="."]
+scale = Vector2(0.140625, 0.140625)
+texture = ExtResource("2_amjws")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

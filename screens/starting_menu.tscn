@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3 uid="uid://b3ytvluuwhbbm"]
+
+[ext_resource type="Texture2D" uid="uid://clmvxjf55ca3o" path="res://asset/store_deco/background/store_bg_1.png" id="1_tjwpe"]
+[ext_resource type="Script" uid="uid://c26bhycbvsvr" path="res://screens/starting_menu.gd" id="1_yves5"]
+[ext_resource type="Texture2D" uid="uid://nvncw6q6jf6" path="res://asset/store_deco/front/store_front_1.png" id="2_yves5"]
+[ext_resource type="Texture2D" uid="uid://bqqe5wm4a3cda" path="res://asset/store_deco/sign/store_sign_1.png" id="3_7t6mx"]
+[ext_resource type="Texture2D" uid="uid://dcbyofwgsndy5" path="res://asset/store_deco/sign/store_sign_2.png" id="4_vpf4h"]
+
+[node name="StartingMenu" type="Node2D"]
+script = ExtResource("1_yves5")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 548.0
+offset_top = -168.0
+offset_right = 1748.0
+offset_bottom = 372.0
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -548.0
+offset_top = 168.0
+offset_right = -540.0
+offset_bottom = 176.0
+text = "Go Inside"
+
+[node name="StoreBg1" type="Sprite2D" parent="."]
+position = Vector2(152, 83)
+texture = ExtResource("1_tjwpe")
+
+[node name="StoreFront1" type="Sprite2D" parent="."]
+position = Vector2(152, 87)
+texture = ExtResource("2_yves5")
+
+[node name="StoreSign1" type="Sprite2D" parent="."]
+position = Vector2(152, 48)
+texture = ExtResource("3_7t6mx")
+
+[node name="StoreSign2" type="Sprite2D" parent="."]
+position = Vector2(152, 48)
+texture = ExtResource("4_vpf4h")
+
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]

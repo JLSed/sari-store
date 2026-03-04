@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://cgm5bwuksofyi"]
+
+[ext_resource type="Texture2D" uid="uid://du2rvjd6mexms" path="res://asset/snacks/clover.png" id="1_3aagn"]
+[ext_resource type="Script" uid="uid://cioujtyisf2s2" path="res://components/snacks/clover.gd" id="1_ndn6b"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3aagn"]
+radius = 10.3987
+height = 24.5563
+
+[node name="Clover" type="RigidBody2D"]
+input_pickable = true
+linear_damp = 1.0
+script = ExtResource("1_ndn6b")
+
+[node name="Clover" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_3aagn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(0.995, 0.965)
+shape = SubResource("CapsuleShape2D_3aagn")
